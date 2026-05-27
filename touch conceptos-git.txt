@@ -1,0 +1,3 @@
+un REPOSITORIO es una herramienta que permite administrar y organizar archivos, de igual manera permite revisar todo el historial de cambios realizados. un repositorio creado en GIT permite no solo organizar archivos sino tambien colaborar con otras personas y guardar toda la informacion desarrollada 
+un COMMIT permite registrar todos los cambios reaizados de un archivo dentro de un repositorio 
+PUSH es un comando que permite guardar un archivo o los cambios realizados dentro de un repositorio dentro de GIT permite guardar en la plataforma para compartir todos los archivos 
